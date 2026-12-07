@@ -1,0 +1,61 @@
+/* Grundfarben und Schrift für die ganze Seite. */
+:root {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #24233a;
+  background: #f7f5ff;
+}
+/* Einheitliche Abstände und Boxgrößen. */
+* { box-sizing: border-box; }
+/* Zentriert den Inhalt auf der Seite. */
+body { margin: 0; min-height: 100vh; }
+/* Gestaltet den farbigen Begrüßungsbereich. */
+.kopf { padding: 3rem 1.5rem; text-align: center; color: white; background: linear-gradient(135deg, #6558d3, #a16bd8); }
+/* Hebt das kleine Markenzeichen hervor. */
+.marke { font-size: .75rem; font-weight: bold; letter-spacing: .18em; }
+/* Setzt die große Überschrift passend in Szene. */
+h1 { margin: .4rem 0; font-size: clamp(2.2rem, 7vw, 4rem); }
+/* Hält die Einleitung luftig. */
+.kopf > p:last-child { margin-bottom: 0; }
+/* Ordnet Formular und Serienliste nebeneinander an. */
+main { display: flex; gap: 2rem; max-width: 1100px; margin: 2.5rem auto; padding: 0 1.5rem; align-items: flex-start; }
+/* Gibt den Inhaltsbereichen eine klare Kartenfläche. */
+.formular-bereich, .liste-bereich { padding: 1.5rem; border-radius: 1rem; background: white; box-shadow: 0 8px 28px #30245a12; }
+/* Reserviert Platz für das Eingabeformular. */
+.formular-bereich { flex: 0 0 300px; }
+/* Lässt die Kartenliste den übrigen Raum nutzen. */
+.liste-bereich { flex: 1; min-width: 0; }
+/* Vereinheitlicht Abschnittsüberschriften. */
+h2 { margin-top: 0; font-size: 1.25rem; }
+/* Zeigt Formularbeschriftungen untereinander. */
+label { display: block; margin: 1rem 0 .4rem; font-weight: bold; }
+/* Gestaltet Eingabefelder gut lesbar. */
+input, select { width: 100%; padding: .8rem; border: 1px solid #d9d5e8; border-radius: .55rem; font: inherit; background: white; }
+/* Markiert das aktive Feld deutlich. */
+input:focus, select:focus { outline: 3px solid #c9c1ff; border-color: #6558d3; }
+/* Hebt den Hauptknopf farbig hervor. */
+button { padding: .75rem 1rem; border: 0; border-radius: .55rem; font: inherit; font-weight: bold; color: white; background: #6558d3; cursor: pointer; }
+/* Zeigt beim Darüberfahren einen dunkleren Knopf. */
+button:hover { background: #4b40ad; }
+/* Trennt den Speichern-Knopf vom Formularfeld. */
+#speichern-knopf { width: 100%; margin-top: 1.25rem; }
+/* Legt die Serienkarten flexibel nebeneinander. */
+.serien-liste { display: flex; flex-wrap: wrap; gap: 1rem; }
+/* Gestaltet jede Serienkarte als eigene Fläche. */
+.serien-karte { flex: 1 1 210px; padding: 1.1rem; border: 1px solid #eeeaf7; border-radius: .8rem; background: #fcfbff; }
+/* Setzt den Serientitel passend ab. */
+.serien-karte h3 { margin: 0 0 .6rem; }
+/* Betont den Status mit einer farbigen Plakette. */
+.status { display: inline-block; padding: .35rem .55rem; border-radius: 2rem; color: #5143aa; background: #eeeaff; font-size: .8rem; }
+/* Ordnet die Kartenaktionen mit etwas Abstand an. */
+.aktionen { display: flex; gap: .5rem; margin-top: 1rem; }
+/* Hält Aktionsknöpfe kompakt. */
+.aktionen button { padding: .55rem .7rem; font-size: .9rem; }
+/* Färbt den Löschknopf als Warnung. */
+.aktionen .loeschen { color: #9c3045; background: #ffedf0; }
+/* Hält den Seitenabschluss dezent. */
+footer { padding: 1rem; text-align: center; color: #6d6980; font-size: .9rem; }
+/* Stapelt die Bereiche auf schmalen Handybildschirmen. */
+@media (max-width: 700px) {
+  main { flex-direction: column; margin: 1.5rem auto; }
+  .formular-bereich, .liste-bereich { width: 100%; }
+}

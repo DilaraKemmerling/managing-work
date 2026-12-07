@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eine einfache Watchlist für deine Lieblingsserien.">
+  <title>Meine Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="kopf">
+    <p class="marke">DEIN SERIENPLANER</p>
+    <h1>Meine Watchlist</h1>
+    <p>Alle Serien, die du noch sehen willst oder schon liebst.</p>
+  </header>
+  <main>
+    <section class="formular-bereich" aria-labelledby="formular-titel">
+      <h2 id="formular-titel">Serie hinzufügen</h2>
+      <form id="serien-formular">
+        <label for="serien-titel">Serientitel</label>
+        <input id="serien-titel" name="titel" type="text" placeholder="z. B. The Bear" required>
+        <label for="serien-status">Dein Status</label>
+        <select id="serien-status" name="status">
+          <option value="Möchte ich sehen">Möchte ich sehen</option>
+          <option value="Schaue ich gerade">Schaue ich gerade</option>
+          <option value="Habe ich gesehen">Habe ich gesehen</option>
+        </select>
+        <button id="speichern-knopf" type="submit">Zur Watchlist hinzufügen</button>
+      </form>
+    </section>
+    <section class="liste-bereich" aria-labelledby="liste-titel">
+      <h2 id="liste-titel">Deine Serien</h2>
+      <div id="serien-liste" class="serien-liste" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>Mit Liebe für deine nächste Lieblingsserie.</footer>
+</body>
+</html>
